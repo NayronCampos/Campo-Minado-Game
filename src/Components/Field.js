@@ -3,8 +3,7 @@ import { StyleSheet, Text, View } from 'react-native';
 import params from '../params';
 import { themes } from '../../themes/themes'
 import Mine from './Mine'
-import Flag from './flag'
-import flag from './flag';
+import Flag from './Flag.js'
 
 export default props => {
     const { mined, opened, nearMines, exploded, flagged } = props // Desestruturação de props
@@ -18,15 +17,9 @@ export default props => {
 
     let color = null
     if (nearMines >0){
-        if(nearMines == 1) color = '#1c75a5'
-        if(nearMines === 2) color = "#043c5a"
-        if(nearMines === 3) color = "#065027"
-        if(nearMines === 4) color = "#18e054"
-        if(nearMines === 5) color = "#727723"
-        if(nearMines === 6) color = "#d5ff05"
-        if(nearMines === 7) color = "#c1480f"
-        if(nearMines === 8) color = "#641005"
-
+        if(nearMines == 1) color = '#339e37'
+        if(nearMines == 2) color = "#0rgb(202, 111, 7)"
+        if(nearMines == 3 || nearMines > 3) color = "#c33003"
 
     }
 

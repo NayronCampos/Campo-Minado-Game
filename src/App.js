@@ -3,9 +3,9 @@ import { StyleSheet, Text, View } from 'react-native';
 import params from './params';
 import { themes } from '../themes/themes'
 import Icon from 'react-native-vector-icons/MaterialIcons'
-import Field from './Components/Field'
+import Field from './Components/Field.js'
 import Mine from './Components/Mine'
-import Flag from './Components/flag';
+import Flag from './Components/Flag';
 
 export default class App extends Component {
   render() {
@@ -14,13 +14,14 @@ export default class App extends Component {
 
         <View style = {styles.title}>
             <Text style={styles.welcome}>CAMPO MINADO</Text>
-            <Icon name='warning'  size={23} color = {themes.colors.icon}
+            <Icon name='warning'  size={23} color = {themes.colors.icone}
             />
         </View>
         
     
             <Text style={styles.instructions}> Tamanho da Grade: {params.getRowsAmount()}x
             {params.getColumnsAmount()}</Text>
+
 
             <Field />
             <Field opened={true}/>
@@ -31,7 +32,8 @@ export default class App extends Component {
             <Field mined opened/>
             <Field mined opened exploded={true}/>
             <Field flagged/>
-            
+
+
      </View>
     );
   }
